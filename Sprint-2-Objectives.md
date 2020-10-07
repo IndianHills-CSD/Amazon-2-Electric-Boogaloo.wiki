@@ -1,0 +1,6 @@
+- Finish Post creation , formatting, and viewing.
+    - Complete our post creation form
+    - Validation for form
+    - Store all data entered into database
+    - Display all post after reading from DB
+    - Display individual post with a search.
